@@ -8,4 +8,4 @@ class Animal(object):
         print("Respirando...")
     
     def __str__(self):
-        return +" "+ self.especie +" "+ self.nombre
+        return  self.especie +" "+ self.nombre

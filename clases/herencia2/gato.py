@@ -2,12 +2,12 @@ from clases.herencia1.animal import Animal
 
 class Gato(Animal):
     
-    def __init__(self,velocidad):
-        super().__init__(velocidad)
+    def __init__(self,especie,nombre,velocidad):
+        super().__init__(especie,nombre)
         self.velocidad = velocidad
            
     def maullar(self):
         print("Maullando...")
     
     def __str__(self):
-        return +" "+ self.velocidad
+        return super().__str__() +" "+ str(self.velocidad)
